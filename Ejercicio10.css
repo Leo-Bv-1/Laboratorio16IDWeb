@@ -1,0 +1,17 @@
+.tabla-productos {
+    width: 300px;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.tabla-productos th,
+.tabla-productos td {
+    border: 1px solid #333;
+    padding: 8px;
+    text-align: left;
+}
+
+.tabla-productos th {
+    background-color: #eaeaea;
+    font-weight: bold;
+}

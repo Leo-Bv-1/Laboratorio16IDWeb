@@ -1,0 +1,8 @@
+.completada {
+    color: green;
+    font-weight: bold;
+}
+
+.pendiente {
+    color: red;
+}

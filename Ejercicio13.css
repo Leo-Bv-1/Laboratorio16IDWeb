@@ -1,0 +1,26 @@
+#app {
+  font-family: Arial;
+  width: 350px;
+}
+
+#formUsuario input {
+  margin: 5px 2px;
+}
+
+button {
+  cursor: pointer;
+}
+
+#tablaUsuarios {
+  margin-top: 15px;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+#tablaUsuarios, 
+#tablaUsuarios th,
+#tablaUsuarios td {
+  border: 1px solid black;
+  padding: 6px;
+  text-align: left;
+}

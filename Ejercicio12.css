@@ -1,0 +1,10 @@
+#cuadrado {
+    width: 80px;
+    height: 80px;
+    background: blue;
+    position: relative;
+    transition: transform 1s linear;
+}
+.mover {
+    transform: translateX(300px);
+}
